@@ -3,9 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://omundofantastico.com.br/</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/selo-mundo-fantastico.png</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://omundofantastico.com.br/assets/img/site/elsa-e-anna-frozen-festa-infantil.jpg</image:loc>
     </image:image>
@@ -14,6 +17,15 @@
     </image:image>
     <image:image>
       <image:loc>https://omundofantastico.com.br/assets/img/site/branca-de-neve-e-rainha-ma-festa-infantil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/cinderela-e-ariel-abraco-festa-infantil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/bela-e-a-fera-com-crianca-festa-infantil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/ariel-com-criancas-festa-infantil.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://omundofantastico.com.br/assets/img/site/branca-de-neve-com-crianca.jpg</image:loc>
@@ -25,10 +37,13 @@
       <image:loc>https://omundofantastico.com.br/assets/img/site/rapunzel-com-aniversariante.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://omundofantastico.com.br/assets/img/site/festa-branca-de-neve-e-rainha-ma.jpg</image:loc>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/herois-mulher-maravilha-supergirl-festa.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://omundofantastico.com.br/assets/img/site/elsa-e-anna-com-aniversariante.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/supergirl-com-crianca-festa-infantil.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://omundofantastico.com.br/assets/img/site/ariel-com-crianca-festa-infantil.jpg</image:loc>
@@ -56,6 +71,21 @@
     </image:image>
     <image:image>
       <image:loc>https://omundofantastico.com.br/assets/img/site/alice-pais-das-maravilhas-personagem-viva.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/cinderela-personagem-viva-festa-infantil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/bela-e-a-fera-personagens-vivos-festa-infantil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/tinker-bell-sininho-personagem-viva-festa-infantil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/huntrix-guerreiras-do-kpop-festa-infantil.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://omundofantastico.com.br/assets/img/site/herois-mulher-maravilha-supergirl-festa-infantil.jpg</image:loc>
     </image:image>
   </url>
 </urlset>
