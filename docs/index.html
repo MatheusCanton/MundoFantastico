@@ -730,6 +730,12 @@
   .ft .ft-h { font-family: var(--f-body); font-weight: 800; line-height: 1.4; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.76rem; margin: 0 0 14px; }
   .ft a { display: block; text-decoration: none; color: var(--on-night-soft); margin-bottom: 9px; font-size: 0.94rem; transition: color 0.2s; }
   .ft a:hover { color: var(--gold-bright); }
+  .credito { white-space: nowrap; }
+  /* o botão flutuante do WhatsApp fica fixo neste canto: reserva o espaço dele */
+  @media (min-width: 900px) { .ft-bottom { padding-right: 84px; } }
+  .credito a { display: inline; color: var(--on-night); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.28); padding-bottom: 1px; transition: color 0.2s, border-color 0.2s; }
+  .credito a:hover { color: var(--gold-bright); border-color: var(--gold-bright); }
+  .credito a:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
   .ft-bottom { margin-top: 44px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 0.84rem; color: var(--on-night-soft); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
   @media (max-width: 720px) { .ft-grid { grid-template-columns: 1fr; gap: 28px; } }
 
@@ -1327,6 +1333,7 @@
   <div class="wrap ft-bottom">
     <span>© 2026 O Mundo Fantástico. Todos os direitos reservados.</span>
     
+    <span class="credito">Site produzido por <a href="https://www.instagram.com/cantonpmatheus/" target="_blank" rel="noopener" data-local="credito">@cantonpmatheus</a></span>
   </div>
 </footer>
 
@@ -1929,7 +1936,7 @@
     if (typeof window.gtag !== 'function') return;
     var a = e.target.closest && e.target.closest('a[href*="instagram.com"]');
     if (!a || e.defaultPrevented) return;
-    var p = { local: 'rodape' };
+    var p = { local: a.getAttribute('data-local') || 'rodape' };
     if (a.classList.contains('shot')) {
       p.local = 'galeria';
       var cap = a.querySelector('.cap');
